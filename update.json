@@ -5,7 +5,7 @@
   "device": "taoyao",
   "release_date": "2026-12-03",
   "size_bytes": 820,
-  "download_url": "https://github.com/zxldriz/hyperos4-taoyao-ota/releases/download/test/zupdater-ota-test.zip",
+  "download_url": "https://github.com/zxldriz/HyperOS4-taoyao/releases/download/test/zupdater-ota-test.zip",
   "sha256": "77a555734be4cc26564967239216156d593c41ce78b919bd951996f76ef6249a",
   "changelog": [
     "Prueba segura de descarga OTA, SHA-256 e instalacion automatica en Recovery.",
