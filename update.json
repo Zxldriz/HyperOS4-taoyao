@@ -1,12 +1,46 @@
 {
-  "version": "v1.0.3",
-  "version_code": 103,
+  "version": "v1.0.4",
+  "version_code": 104,
   "os_version": "OS4.0.25.0.XEOCNXM",
   "device": "taoyao",
-  "release_date": "2026-12-03",
-  "size_bytes": 820,
-  "download_url": "",
-  "sha256": "",
+  "release_date": "2026-12-05",
+  "size_bytes": 1258291200,
+  "download_url": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1.0.4/HyperOS4-OTA-v1.0.4.zip",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "title": "HyperOS 4 · Update v1.0.4",
+  "subtitle": "Launcher fluidity, Themes & Widgets fix, Global localization and ZUpdater OTA notifications.",
+  "changelog_sections": [
+    {
+      "title": "Launcher & Fluidity",
+      "badge": "120Hz",
+      "banner_url": "https://ximitime.com/wp-content/uploads/2026/08/HyperOS-4-3-768x407.jpg.webp",
+      "items": [
+        "Optimized PreStartingManager preload and fixed rapid open/close glitches.",
+        "Fixed perf-hal async queue saturation and SurfaceFlinger backpressure jank.",
+        "Respects user 60Hz / 120Hz choice across reboots."
+      ]
+    },
+    {
+      "title": "Themes, Widgets & Localization",
+      "badge": "Fixed",
+      "banner_url": "https://raw.githubusercontent.com/zxldriz/HyperOS4-taoyao/main/banner_themes.png",
+      "items": [
+        "Fixed Theme Apply/Build and Desktop Widgets closing immediately.",
+        "Restored ThemeManager Profile stability and Global multi-language overlays."
+      ]
+    },
+    {
+      "title": "ZUpdater OTA",
+      "badge": "New",
+      "items": [
+        "Added automatic background update notifications and background download service.",
+        "Added customizable release banners, per-section banners, titles, and sectioned changelogs."
+      ]
+    }
+  ],
   "changelog": [
+    "Launcher fluidity & PreStartingManager preload optimizations (respects 60Hz/120Hz choice).",
+    "Fixed Theme Apply/Build, Profile crash, and Desktop Widgets.",
+    "Global localization fixes and ZUpdater OTA notifications, background download & custom sections."
   ]
 }
