@@ -1,12 +1,54 @@
 {
-  "version": "v1.0.3",
-  "version_code": 103,
+  "version": "v1.0.4",
+  "version_code": 104,
   "os_version": "OS4.0.25.0.XEOCNXM",
   "device": "taoyao",
-  "release_date": "2026-12-03",
-  "size_bytes": 820,
-  "download_url": "",
-  "sha256": "",
+  "release_date": "2026-12-05",
+  "size_bytes": 6325879546,
+  "download_url": "https://huggingface.co/datasets/Zxldriz/HyperOS4-taoyao/resolve/main/updates/HyperOS4-OTA-v1.0.4.zip",
+  "sha256": "a0925928cc131ac2f2322010b978972d114035fbd42558a75294147ddbf7c9cf",
+  "title": "HyperOS 4 · Update v1.0.4",
+  "subtitle": "MiuiCamera 6.7 (Ultra HD & Vlog), smoother app open/close animations, ZUpdater Glass UI and thermal/RAM tuning.",
+  "changelog_sections": [
+    {
+      "title": "App Open & Close Animations",
+      "badge": "Smooth",
+      "items": [
+        "Improved rapid app open and close animations for smoother transitions without visual glitches.",
+        "Special thanks to @RyanTuff777 — thank you so much for the help with this!"
+      ]
+    },
+    {
+      "title": "Camera 6.7",
+      "badge": "Fixed",
+      "items": [
+        "Integrated MiuiCamera 6.7 and fixed Ultra HD preview session configuration.",
+        "Fixed Vlog mode crash and embedded offline vv resources and libraries.",
+        "Removed experimental warning dialogs and cleaned settings title scroll."
+      ]
+    },
+    {
+      "title": "ZUpdater",
+      "badge": "UI",
+      "items": [
+        "Added real progressive TopBar blur and smoother randomized hero gradient.",
+        "Added ZUpdater Settings dialog with dropdown check interval and notification switch.",
+        "Fixed dynamic status card animation so updates render cleanly in place."
+      ]
+    },
+    {
+      "title": "System, Thermal & RAM",
+      "badge": "Optimized",
+      "items": [
+        "Tuned ART heap, HWUI caches, ZRAM swappiness and thermal/Control Center fluidity.",
+        "Removed duplicate unsigned NQNfcNci package keeping Xiaomi signed XMNfcNci."
+      ]
+    }
+  ],
   "changelog": [
+    "Improved rapid app open and close animations (special thanks to @RyanTuff777 for the help!).",
+    "MiuiCamera 6.7: fixed Ultra HD and Vlog modes offline and removed experimental alerts.",
+    "ZUpdater: real progressive TopBar blur, randomized hero gradient and notification interval settings.",
+    "Thermal, RAM & Control Center fluidity tuning plus duplicate NFC cleanup."
   ]
 }
