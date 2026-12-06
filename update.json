@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.3",
-  "version_code": 103,
+  "version": "v1.0.4",
+  "version_code": 104,
   "os_version": "OS4.0.25.0.XEOCNXM",
   "device": "taoyao",
-  "release_date": "2026-12-03",
-  "size_bytes": 820,
+  "release_date": "2026-12-05",
+  "size_bytes": 0,
   "download_url": "",
   "sha256": "",
-  "changelog": [
-  ]
+  "title": "This is false update (1.0.5 soon)!",
+  "subtitle": "Soon"
 }
