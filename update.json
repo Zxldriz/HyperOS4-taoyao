@@ -1,74 +1,12 @@
 {
-  "version": "v1.5.0",
-  "version_code": 150,
+  "version": "v1.0.4",
+  "version_code": 104,
   "os_version": "OS4.0.25.0.XEOCNXM",
   "device": "taoyao",
-  "release_date": "2026-12-10",
-  "size_bytes": 6272055789,
-  "download_url": "https://huggingface.co/datasets/Zxldriz/HyperOS4-taoyao/resolve/main/updates/HyperOS4-OTA-v1.5.0.zip",
-  "sha256": "f918ed9cdcfac529b16235dec4c223cf43128c67fd02c530df2f625955e01482",
-  "title": "HyperOS 4 · Update v1.5.0",
-  "subtitle": "New ZTools suite (Liquid Wave & Edge Bezel), ZUpdater v1.0.3 with EN/ES support, Camera Night Mode fix, A/B slot fix, updated system apps and system optimizations.",
-  "changelog_sections": [
-    {
-      "title": "ZTools",
-      "badge": "New",
-      "items": [
-        "Added ZTools directly at the top of Settings (above Xiaomi Account) with custom icon, hidden launcher icon, and native sub-pages.",
-        "Added independent 3-dot Language selector supporting System default (Auto), English, and Español across the entire suite."
-      ]
-    },
-    {
-      "title": "Liquid Wave",
-      "badge": "New",
-      "items": [
-        "Added native AGSL fluid fingerprint unlock wave anchored to the under-display fingerprint sensor with smooth press, hold, release, and unlock transitions.",
-        "Added quick presets, Default tint or pure crystal modes, custom tint and RGB color picker, plus full parameter tuning (scale, X/Y offset, trigger mode, cancel duration, hold speed, speed, intensity, width, and sparkles).",
-        "Added custom lockscreen preview photo picker with framing cropper and an option to hide the fingerprint icon."
-      ]
-    },
-    {
-      "title": "Edge Bezel",
-      "badge": "New",
-      "items": [
-        "Added native iOS-style hardware bezel squeeze animation for Volume Up, Volume Down, and Power buttons with rounded rectangle, capsule, and curve shapes.",
-        "Added independent button sizes and position calibration, indefinite hold support until release, realistic phone preview, and dynamic Volume Bar push (down to 5% intensity) without edge overlay artifacts."
-      ]
-    },
-    {
-      "title": "ZUpdater v1.0.3",
-      "badge": "UI",
-      "items": [
-        "Added independent Auto, English, and Español language selector with full translations across UI, notifications, and recovery dialogs.",
-        "Refined hero collapse animation, bidirectional overscroll feel, smoother TopBar dark-to-solid background transition, and haptic feedback.",
-        "Redesigned Settings popover with a structured Notification section, zero dismiss flash, and automatic detection of already-downloaded OTA files on reopen."
-      ]
-    },
-    {
-      "title": "Camera 6.7",
-      "badge": "Fixed",
-      "items": [
-        "Fixed rear Night Mode photo capture and saving on taoyao."
-      ]
-    },
-    {
-      "title": "System, Apps & Stability",
-      "badge": "Optimized",
-      "items": [
-        "Fixed A/B active slot fallback so boots automatically mark slot A successful.",
-        "Fixed Always-On Display (AOD) fullscreen rendering and screen-off flicker.",
-        "Updated official Xiaomi system apps (Contacts, Clock, Messages, Downloads, and Notes).",
-        "Fixed MIUIFileExplorer APK installs to open directly with InstallerX Revived, and cleaned redundant font and notification toggles.",
-        "Optimized thermal/perf hint handling, Bluetooth audio/video playback stability, 120 Hz frame pacing, and launcher fluidity."
-      ]
-    }
-  ],
-  "changelog": [
-    "New ZTools suite at the top of Settings with Auto/English/Español language selector and native sub-pages.",
-    "Liquid Wave: native AGSL FOD fingerprint wave with presets, custom RGB tint, full physics/position controls, custom preview cropper, and hide-icon option.",
-    "Edge Bezel: iOS-style Volume/Power bezel squeeze animation with independent sizing/calibration, indefinite hold, phone preview, and clean dynamic Volume Bar push.",
-    "ZUpdater v1.0.3: Auto/EN/ES language selector, refined hero collapse & TopBar transition, redesigned Settings popover, haptics, and downloaded OTA auto-detection.",
-    "Camera 6.7: fixed rear Night Mode capture and saving on taoyao.",
-    "Fixed A/B slot fallback, fixed AOD fullscreen flicker, updated Xiaomi system apps, InstallerX direct handoff from File Explorer, and thermal/Bluetooth/120 Hz optimizations."
-  ]
+  "release_date": "2026-12-05",
+  "size_bytes": 0,
+  "download_url": "",
+  "sha256": "",
+  "title": "This is false update (1.0.5 soon)!",
+  "subtitle": "Soon"
 }
